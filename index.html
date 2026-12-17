@@ -2007,11 +2007,11 @@ function renderTips() {
     'gn operates on the next search match as a motion',
     'Add c to :s for confirmation: :%s/old/new/gc',
   ];
+  var ul = el('ul', { className: 'lesson-tips' });
   tips.forEach(function(t) {
-    cont.appendChild(el('div', { className: 'ref-row' }, [
-      el('span', { className: 'ref-desc' }, renderRichText(t)),
-    ]));
+    ul.appendChild(el('li', null, renderRichText(t)));
   });
+  cont.appendChild(ul);
 }
 
 function renderPracticalVimIndex() {
