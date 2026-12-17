@@ -1789,6 +1789,9 @@ function renderCredit() {
   cont.appendChild(document.createTextNode(' by Drew Neil \xb7 Original design by '));
   var a3 = el('a', { href: 'https://www.viemu.com', target: '_blank' }, 'viemu.com');
   cont.appendChild(a3);
+  cont.appendChild(document.createTextNode(' \xb7 Back in the shell? '));
+  var a4 = el('a', { href: 'https://rmarquis.github.io/returnkey/', target: '_blank' }, 'The Return Key');
+  cont.appendChild(a4);
 }
 
 var _lastLesson = { filter: null, level: null, shift: null, selected: null };
